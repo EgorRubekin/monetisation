@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+*.zip
+
+/results/paths_test.csv
+
+/Avito.pptx
+~$*.pptx
